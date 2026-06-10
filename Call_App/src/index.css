@@ -1,0 +1,17 @@
+@import "tailwindcss";
+body{
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  background-color: #282c34;
+  justify-content: center;
+ color: #ffffff;
+}
+.app{
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
